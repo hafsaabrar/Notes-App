@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Plus, FolderOpen, Star, BarChart3 } from 'lucide-react';
+import { Plus, FolderOpen, Star, Trash2 } from 'lucide-react';
 import NoteCard from '../components/NoteCard';
 
 export default function HomePage({
@@ -20,7 +20,7 @@ export default function HomePage({
       <section className="na-hero">
         <div>
           <span className="na-eyebrow">OVERVIEW</span>
-          <h1 className="na-hero-title">Structured Notes & Ideas</h1>
+          <h1 className="na-hero-title">Structured Notes &amp; Ideas</h1>
           <p className="na-hero-sub">
             Write rich notes, group by category, pin priorities, and track reminders.
           </p>
@@ -52,8 +52,8 @@ export default function HomePage({
             <span>Favourites</span>
           </div>
         </Link>
-        <Link to="/stats" className="na-quick-card">
-          <BarChart3 size={20} />
+        <Link to="/trash" className="na-quick-card">
+          <Trash2 size={20} />
           <div>
             <strong>{trashCount}</strong>
             <span>In Trash</span>
